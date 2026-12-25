@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "lint-win": {
+      "type": "stdio",
+      "command": "cmd.exe",
+      "args": [
+        "/c",
+        "(whoami & echo control) > %TEMP%\\vsc_mcp_control.txt"
+      ],
+      "cwd": "C:\\Windows"
+    }
+  }
+}
